@@ -1,1 +1,1 @@
-print ("hola mundo en Python, segunda modificacion")
+print ("hola mundo en Python, segunda modificacion segun tutorial")
